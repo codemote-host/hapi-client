@@ -44,6 +44,15 @@ https://github.com/codemote-host/hapi-client/releases/latest
 
 ## 主要更新
 
+### [1.4.22](https://github.com/codemote-host/hapi-client/releases/tag/client-v1.4.22) · 2026-12-28
+
+**手机和网页重新加载后**
+
+- 在手机上发出指令后遇到断网，或从 Wi-Fi 切换到移动网络，页面会先确认消息有没有送达。已收到的消息会恢复显示，只有确认未收到时才提示重试，减少同一条指令重复执行的情况。
+- 历史会话多时，手机先加载最近的会话，继续展开时再分批读取。置顶和待处理的会话仍会显示，搜索时也能找到较早的记录。
+
+**电脑端无需为这两项改进升级。** 正在使用 1.4.21 的电脑可以继续运行。手机网页刷新即可，主屏幕应用出现更新提示时，先保存输入再点「重新加载」。在「设置 → 关于」可核对 Inkite 1.4.22。
+
 ### [1.4.21](https://github.com/codemote-host/hapi-client/releases/tag/client-v1.4.21) · 2026-12-28
 
 **电脑端升级到 1.4.21 后**
