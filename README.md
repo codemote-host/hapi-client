@@ -24,11 +24,18 @@ https://github.com/codemote-host/hapi-client/releases/latest
 更早版本按包内说明迁移。保留账号、项目权限和运行状态。
 遇到完整版、在跑的任务、排队消息或待审批时停止升级，不要强停进程。
 
-3. 首次安装时，问我管理员提供的 HTTPS 服务地址和允许访问的项目目录。
-完整解压后按系统安装成员版，不安装 Hub。需要登录时给我完整的 auth login 命令，
-等我在自己的终端输入个人 Key 和验证码。请勿在聊天里索取或展示任何凭据。
-登录后检查 projects status。首次尚未同步时，说明范围并让我在本机确认 projects enable。
-尊重已有的只读或关闭设置。只开放我确认的目录，按包内说明启动 Runner。
+3. 首次安装时，先问我管理员提供的 HTTPS 服务地址。完整解压后按包内说明安装成员版，不安装 Hub。
+请自行找到已核验的 ZIP，把原包的绝对路径传给 --archive。需要登录时，给我完整的 auth login 命令，
+等我在本机终端输入个人 Key 和验证码。请勿在聊天里索取或展示任何凭据。
+
+- Windows 首次安装和启动都不需要我提供项目目录。登录后默认同步 Codex 正式项目和
+  来源已核实的无项目会话。用 projects status 核对，已启用时直接执行 runner start。
+  只有我明确要求额外开放文件夹时，才询问该路径并添加 --workspace-root。
+- macOS 和 Linux 先让我确认要开放的项目目录。Mac 安装时也指定该目录并检查访问权限。
+  确认同步设置后，用 runner start --workspace-root 加我授权的目录绝对路径启动。
+
+首次接入时，若 projects status 显示尚未启用同步，说明范围并让我在本机确认 projects enable，
+再检查同步状态。保留已有的只读或关闭设置。
 
 4. 最后核对版本、auth status、projects status 和 runner status。
 告诉我手机访问地址、如何确认电脑在线和项目可见，以及还需我完成的步骤。
