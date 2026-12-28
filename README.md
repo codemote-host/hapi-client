@@ -1,6 +1,6 @@
 # Senmora HAPI 成员客户端下载
 
-[查看正式发布和下载文件](https://github.com/codemote-host/hapi-client/releases)
+[复制给 Agent](#复制给-agent) · [主要更新](#主要更新) · [下载最新版](https://github.com/codemote-host/hapi-client/releases/latest) · [历史版本](https://github.com/codemote-host/hapi-client/releases)
 
 适用于 Windows x64、Apple Silicon Mac 和 Linux x86-64。下载公开成员版无需加入 GitHub 组织或登录 GitHub。使用 HAPI 服务仍需向管理员单独领取服务地址和个人 Key。
 
@@ -14,6 +14,7 @@
 
 1. 检查系统、CPU 架构、Codex 和已有安装。成员版请从下方地址获取。
 https://github.com/codemote-host/hapi-client/releases/latest
+操作前先读该版本的发布说明，简述主要变化，告诉我哪些改进需要升级电脑端。
 手动下载时，只取适合本机的成员 ZIP 和同版 SHA256SUMS。
 先核对 SHA-256，再按包内 README.txt 操作。校验失败就停止，跳过源码包和完整版。
 
@@ -33,6 +34,29 @@ https://github.com/codemote-host/hapi-client/releases/latest
 告诉我手机访问地址、如何确认电脑在线和项目可见，以及还需我完成的步骤。
 不要替我发送测试消息或调用模型。
 ```
+
+## 主要更新
+
+### [1.4.21](https://github.com/codemote-host/hapi-client/releases/tag/client-v1.4.21) · 2026-12-28
+
+**电脑端升级到 1.4.21 后**
+
+- Codex 正在执行任务或还有消息排队时，会提醒你稍后再手动压缩对话，避免打断当前任务。
+- 连接繁忙时，任务开始和结束的状态也会发送到手机，减少任务已结束却仍显示运行中的情况。
+- 在手机上点「拒绝」时，即使底层工具缺少对应选项，也会取消这次请求。
+
+**手机和网页重新加载后**
+
+- 撤回排队消息时，如果电脑已开始执行，页面会保留消息并显示实际状态。
+- 恢复 Codex 会话时，明确选择「默认权限」会覆盖上次的高权限设置。
+- DeepSeek Harness 的命令菜单隐藏误显示的 Claude 内置命令，保留自定义命令。
+- 缩放分享图片或图表后，视图会保持在你选定的位置。
+- 「设置 → 关于」显示 Inkite 1.4.21，并注明选用 HAPI v0.37.5 的部分修复。
+
+### [1.4.20](https://github.com/codemote-host/hapi-client/releases/tag/client-v1.4.20) · 2026-12-28
+
+- Windows、Apple Silicon Mac 和 Linux 成员版开放下载，后续在线更新无需登录 GitHub。
+- 改进 Codex 旧会话兼容性，减少因消息中新增空字段而被误判为只读的情况。
 
 ## 选择安装包
 
