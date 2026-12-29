@@ -44,6 +44,18 @@ https://github.com/codemote-host/hapi-client/releases/latest
 
 ## 主要更新
 
+### [1.4.24](https://github.com/codemote-host/hapi-client/releases/tag/client-v1.4.24) · 2026-12-29
+
+**修复 ChatGPT 自动更新后，手机无法引导 Mac 当前任务的问题。**
+
+- Runner 会自动识别 ChatGPT 的队列功能。只要相关功能保持兼容，就不用每次更新 ChatGPT 都跟着升级 Runner。
+- 想让 Mac 先检查日志，可以在手机上长按发送，滑到「引导」松开。已经排队的文字，点消息旁的右弯箭头即可。
+- 后台唤醒不可用时，文字引导仍可使用 Mac 原会话里已显示的按钮。收到原回合的回执后，手机显示「已介入」。找不到对应按钮时会保留排队消息并提示原因，无需重复发送。
+
+**谁需要升级**　已使用 1.4.23 网页和 Hub 的成员，只需将 Mac Runner 升到 1.4.24。手机网页无需更新，Windows 和 Linux 无需为这项修复升级。
+
+**使用条件**　Mac 独立运行 ChatGPT 时，请保持原会话可见。文字引导默认关闭。请按安装包 README.txt 的说明单独开启，并为受信任的 Runner 授予辅助功能权限。卡片实时答题有独立开关，仍需要后台唤醒。普通发送不受影响。
+
 ### [1.4.23](https://github.com/codemote-host/hapi-client/releases/tag/client-v1.4.23) · 2026-12-29
 
 **Mac 正在执行 Codex 任务时，也能从手机补充要求。**
